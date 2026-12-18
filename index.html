@@ -7,15 +7,16 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="英語習慣">
-<meta name="theme-color" content="#14907f">
+<meta name="theme-color" content="#ff7a45">
 <title>英語習慣</title>
 <link rel="apple-touch-icon" id="touchIcon">
 <style>
 :root{
-  --pri:#14907f; --pri-d:#0d6b5e; --pri-l:#e3f3f0; --pri-m:#9fd6cc;
-  --out:#3d6fb6; --out-l:#e6eef9;
-  --bg:#f3f6f5; --card:#fff; --ink:#1d2725; --sub:#66736f; --line:#e2e8e6;
-  --warn:#c9622a; --warn-l:#fbeee6;
+  --pri:#f26a2e; --pri-d:#d9480f; --pri-l:#ffede3; --pri-m:#ffc2a1;
+  --grad:linear-gradient(135deg,#ffb13b 0%,#ff7a45 45%,#f2545b 100%);
+  --out:#5a4fcf; --out-l:#eeecfc;
+  --bg:#faf6f2; --card:#fff; --ink:#2a2320; --sub:#7a6f69; --line:#efe6df;
+  --warn:#d63b4b; --warn-l:#fde8ea;
   --r:14px;
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -24,8 +25,8 @@ html,body{margin:0;background:var(--bg);color:var(--ink);
   font-size:15px;line-height:1.55}
 main{max-width:640px;margin:0 auto;padding:0 14px calc(90px + env(safe-area-inset-bottom))}
 h2{font-size:15px;margin:22px 4px 8px;display:flex;align-items:center;gap:8px}
-h2 .cnt{font-size:12px;font-weight:600;color:var(--sub);background:#e7ecea;border-radius:99px;padding:1px 9px}
-.hero{background:linear-gradient(135deg,var(--pri),var(--pri-d));color:#fff;margin:0 -14px;
+h2 .cnt{font-size:12px;font-weight:600;color:var(--sub);background:#f1e8e1;border-radius:99px;padding:1px 9px}
+.hero{background:var(--grad);color:#fff;margin:0 -14px;
   padding:calc(18px + env(safe-area-inset-top)) 20px 20px;border-radius:0 0 22px 22px}
 .hero .date{font-size:13px;opacity:.85}
 .hero .ttl{font-size:21px;font-weight:700;margin:2px 0 12px}
@@ -38,17 +39,17 @@ h2 .cnt{font-size:12px;font-weight:600;color:var(--sub);background:#e7ecea;borde
 .lesson-no{font-size:12px;font-weight:700;color:var(--pri);letter-spacing:.04em}
 .lesson-title{font-size:18px;font-weight:700;margin:2px 0}
 .crumb{font-size:12px;color:var(--sub)}
-.seg{display:flex;background:#edf1f0;border-radius:11px;padding:3px;margin:14px 0 6px}
+.seg{display:flex;background:#f3ebe5;border-radius:11px;padding:3px;margin:14px 0 6px}
 .seg button{flex:1;border:0;background:none;padding:8px 4px;border-radius:9px;font:inherit;font-size:14px;font-weight:600;color:var(--sub)}
 .seg button.on{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.08)}
 .seg .pc{font-size:12px;font-weight:500;margin-left:4px;color:var(--sub)}
-.bar{height:6px;background:#e7ecea;border-radius:99px;overflow:hidden;margin:6px 0 2px}
-.bar i{display:block;height:100%;background:var(--pri);border-radius:99px;transition:width .3s}
+.bar{height:6px;background:#f1e8e1;border-radius:99px;overflow:hidden;margin:6px 0 2px}
+.bar i{display:block;height:100%;background:var(--grad);border-radius:99px;transition:width .3s}
 .bar.out i{background:var(--out)}
 .phase{font-size:11px;font-weight:700;color:var(--sub);letter-spacing:.06em;margin:14px 0 2px 2px}
 .step{display:flex;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}
 .step:last-child{border-bottom:0}
-.chk{flex:none;width:32px;height:32px;border-radius:50%;border:2px solid #c5cfcc;background:#fff;
+.chk{flex:none;width:32px;height:32px;border-radius:50%;border:2px solid #d9ccc3;background:#fff;
   display:grid;place-items:center;padding:0;cursor:pointer;margin-top:1px}
 .chk svg{width:16px;height:16px;stroke:#fff;stroke-width:3;fill:none;opacity:0}
 .done>.chk{background:var(--pri);border-color:var(--pri)}
@@ -59,22 +60,22 @@ h2 .cnt{font-size:12px;font-weight:600;color:var(--sub);background:#e7ecea;borde
 .num{font-size:12px;font-weight:700;color:var(--pri)}
 .out .num{color:var(--out)}
 .time{font-size:12px;color:var(--sub);font-weight:500}
-.done .stitle .t{color:var(--sub);text-decoration:line-through;text-decoration-color:#b9c4c1}
+.done .stitle .t{color:var(--sub);text-decoration:line-through;text-decoration-color:#cdbfb6}
 .desc{font-size:13px;color:var(--sub);margin-top:2px}
 textarea{width:100%;margin-top:8px;border:1px solid var(--line);border-radius:10px;padding:9px 10px;
-  font:inherit;font-size:16px;min-height:64px;resize:vertical;background:#fbfcfc;color:var(--ink)}
+  font:inherit;font-size:16px;min-height:64px;resize:vertical;background:#fffcfa;color:var(--ink)}
 textarea:focus{outline:2px solid var(--pri-m);border-color:transparent}
-.quote{margin-top:8px;background:#f5f8f7;border-left:3px solid var(--pri-m);border-radius:6px;padding:8px 10px;
+.quote{margin-top:8px;background:#fdf6f1;border-left:3px solid var(--pri-m);border-radius:6px;padding:8px 10px;
   font-size:14px;white-space:pre-wrap;word-break:break-word}
-.out .quote{border-left-color:#a9c1e6}
+.out .quote{border-left-color:#c3bdf2}
 .btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
 .btn{border:0;border-radius:10px;padding:9px 14px;font:inherit;font-size:14px;font-weight:600;
-  background:var(--pri);color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:6px;cursor:pointer}
+  background:var(--grad);color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:6px;cursor:pointer}
 .btn.o{background:var(--out)}
-.btn.ghost{background:#eef2f1;color:var(--ink)}
+.btn.ghost{background:#f3ebe5;color:var(--ink)}
 .btn.warn{background:var(--warn-l);color:var(--warn)}
 .btn.wide{width:100%;justify-content:center;padding:12px}
-.note{font-size:12px;color:var(--sub);background:#f5f8f7;border-radius:8px;padding:6px 9px;margin-top:10px}
+.note{font-size:12px;color:var(--sub);background:#fdf6f1;border-radius:8px;padding:6px 9px;margin-top:10px}
 .badge{font-size:11px;font-weight:700;border-radius:6px;padding:2px 7px;white-space:nowrap}
 .badge.in{background:var(--pri-l);color:var(--pri-d)}
 .badge.out{background:var(--out-l);color:var(--out)}
@@ -83,10 +84,10 @@ textarea:focus{outline:2px solid var(--pri-m);border-color:transparent}
 .rv-head b{font-size:15px}
 .rv.alldone{opacity:.6}
 .empty{text-align:center;color:var(--sub);font-size:14px;padding:18px 10px}
-.banner{background:linear-gradient(135deg,#fff7e0,#fdecc8);border-radius:var(--r);padding:16px;text-align:center;margin-top:14px}
+.banner{background:linear-gradient(135deg,#fff3e0,#ffe0d6);border-radius:var(--r);padding:16px;text-align:center;margin-top:14px}
 .banner b{font-size:17px;display:block}
 .upcoming{display:flex;gap:8px;margin-top:8px}
-.upcoming div{flex:1;background:#f5f8f7;border-radius:10px;padding:8px;text-align:center;font-size:12px;color:var(--sub)}
+.upcoming div{flex:1;background:#fff;border-radius:10px;padding:8px;text-align:center;font-size:12px;color:var(--sub)}
 .upcoming b{display:block;font-size:18px;color:var(--ink)}
 /* lessons */
 .chap{font-size:13px;font-weight:700;color:var(--pri-d);margin:22px 4px 6px}
@@ -97,18 +98,18 @@ textarea:focus{outline:2px solid var(--pri-m);border-color:transparent}
 .lrow .tt small{display:block;color:var(--sub);font-size:11px}
 .lrow.cur{outline:2px solid var(--pri-m)}
 .pill{width:26px;height:20px;border-radius:6px;font-size:10px;font-weight:700;display:grid;place-items:center;
-  background:#eef2f1;color:#a8b4b0;flex:none}
+  background:#f3ebe5;color:#c2b5ac;flex:none}
 .pill.in.on{background:var(--pri);color:#fff}
 .pill.out.on{background:var(--out);color:#fff}
 /* calendar */
 .cal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
-.cal-head button{border:0;background:#eef2f1;border-radius:8px;width:34px;height:30px;font-size:16px}
+.cal-head button{border:0;background:#f3ebe5;border-radius:8px;width:34px;height:30px;font-size:16px}
 .cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
 .cal .w{font-size:11px;color:var(--sub)}
-.cal .d{aspect-ratio:1;border-radius:8px;display:grid;place-items:center;font-size:12px;background:#f1f4f3;color:var(--sub)}
-.cal .d.l1{background:#cfeae5;color:var(--ink)}
-.cal .d.l2{background:#7ccabd;color:#fff}
-.cal .d.l3{background:var(--pri);color:#fff;font-weight:700}
+.cal .d{aspect-ratio:1;border-radius:8px;display:grid;place-items:center;font-size:12px;background:#f5eee9;color:var(--sub)}
+.cal .d.l1{background:#ffe0cc;color:var(--ink)}
+.cal .d.l2{background:#ffa66b;color:#fff}
+.cal .d.l3{background:#f2545b;color:#fff;font-weight:700}
 .cal .d.today{outline:2px solid var(--ink)}
 .cal .d.blank{background:none}
 .legend{display:flex;gap:6px;align-items:center;justify-content:flex-end;font-size:11px;color:var(--sub);margin-top:8px}
@@ -203,12 +204,12 @@ const STEPS={
   {id:10,ph:'Post-Input',t:'自己フィードバック',tm:'',d:'できたこと・言えなかった表現・次の課題をメモする',note:'inFb',ph2:'例）"Let me introduce…" はすぐ言えた。リンキングがまだ聞き取れない'},
  ],
  out:[
-  {id:1,ph:'概念化：何を言うか',t:'キーワード抽出',tm:'1分',d:'この場面で自分が言いたいことを、5W1Hのキーワードで書き出す',note:'kw',ph2:'例）Who: 新任の同僚 / What: チームに紹介 / Why: 来週から一緒に担当'},
-  {id:2,ph:'文章化：どう言うか',t:'型を活用して文章をつくる',tm:'8分',d:'DIALOGの表現を「型」にして、自分の状況の英文を書く',note:'draft',ph2:'英文を書く（③の添削プロンプトに自動で入ります）'},
-  {id:3,ph:'文章化：どう言うか',t:'AI添削',tm:'3分',d:'プロンプトをコピーしてChatGPTで添削してもらい、修正後の英文を下に貼る',prompt:'fix',note:'fixed',ph2:'添削後の英文を貼り付け（④音読と復習で使います）'},
+  {id:1,ph:'概念化：何を言うか',t:'キーワード抽出',tm:'1分',d:'言いたいことを、5W1Hでイメージする',prompt:'out'},
+  {id:2,ph:'文章化：どう言うか',t:'型を活用して文章をつくる',tm:'8分',d:'型を活用して、自分で話してみる'},
+  {id:3,ph:'文章化：どう言うか',t:'AI添削',tm:'3分',d:'発話をChatGPTに添削してもらい、修正後の英文を以下に貼る',note:'fixed',ph2:'添削後の英文を貼り付け（④音読と復習で使います）'},
   {id:4,ph:'音声化：言ってみる',t:'音読',tm:'1分×3回',d:'添削後の英文を音読する',show:true},
   {id:5,ph:'スラスラトレーニング',t:'独り言トレーニング',tm:'1分×3回',d:'何も見ずに、場面を思い浮かべて独り言で話す'},
-  {id:6,ph:'スラスラトレーニング',t:'ChatGPTへ発話',tm:'10分',d:'プロンプトを貼って送信 → 音声モードに切り替えてロールプレイ',prompt:'talk'},
+  {id:6,ph:'スラスラトレーニング',t:'ChatGPTへ発話',tm:'10分',d:'ChatGPTへ向けて発話し、再添削してもらう'},
   {id:7,ph:'メタ認知',t:'自己フィードバック',tm:'2分',d:'ChatGPTの指摘も踏まえて、良かった点と課題をメモする',note:'outFb',ph2:'例）"Could you…?" は自然に使えた。数字の言い方で詰まった'},
  ]};
 const RSTEPS={
@@ -228,7 +229,12 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 
 /* ===== 保存データ ===== */
 const KEY='eigo-habit-v1';
-const blank=()=>({v:1,lessons:{},reviews:{},pick:null,activity:{},settings:{intervals:[1,3,7,14],time:'07:00'}});
+const DEFAULT_PROMPT=`あなたは私のビジネス英会話コーチです。次の流れで練習に付き合ってください。
+1. 今日のテーマで、私が言いたいことを5W1H（Who / What / When / Where / Why / How）で整理するのを手伝ってください。質問は日本語で1つずつしてください。
+2. 整理できたら、私が英語で話します（音声入力）。
+3. 私の英語を添削し、ビジネスの場で自然な英文の全文と、修正点の簡単な説明（日本語）を示してください。
+4. その後、私が修正版を見ずにもう一度話すので、再度添削してください。`;
+const blank=()=>({v:1,lessons:{},reviews:{},pick:null,activity:{},settings:{intervals:[1,3,7,14],time:'07:00',promptOut:DEFAULT_PROMPT}});
 function load(){try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.v){const b=blank();return {...b,...s,settings:{...b.settings,...s.settings}};}}catch(e){}return blank();}
 let S=load();
 const save=()=>localStorage.setItem(KEY,JSON.stringify(S));
@@ -295,27 +301,8 @@ function bestStreak(){const ds=Object.keys(S.activity).filter(k=>S.activity[k]>0
 function ctx(L){return `場面：${L.secEn}（${L.sec}）\nレッスン：Lesson ${L.n}「${L.title}」`;}
 function myText(n){const t=peek(n).notes;return (t.fixed||t.draft||'').trim();}
 function buildPrompt(kind,n){
-  const L=LBY[n], nt=peek(n).notes;
-  if(kind==='fix') return `ビジネス英会話の練習をしています。
-${ctx(L)}
-
-以下の英文を添削してください。
-1. 文法・語法の誤りを修正
-2. ビジネスの場でより自然で丁寧な表現を提案
-3. 修正後の英文の全文を最後にまとめて提示
-4. 修正点は日本語で簡潔に説明
-
-【英文】
-${(nt.draft||'').trim()||'（ここに英文を貼り付け）'}`;
-  if(kind==='talk') return `音声でビジネス英会話のロールプレイ練習をしたいです。
-${ctx(L)}
-
-・あなたはこの場面の相手役（同僚・上司・取引先など、場面に合う人物）を演じ、英語だけで話してください。
-・1回の発言は1〜2文と短くし、私にたくさん話させてください。
-・私の英語が不自然でも会話の途中では止めず、最後にまとめて指摘してください。
-・10分ほど経つか、私が "Let's finish." と言ったら終了し、日本語で「良かった点」「改善点」「次に使いたい表現」を3つずつ教えてください。
-${myText(n)?`\n今日私が準備した英文（できるだけ使います）：\n${myText(n)}\n`:''}
-では、あなたから話し始めてください。`;
+  const L=LBY[n];
+  if(kind==='out') return `${(S.settings.promptOut||'').trim()}\n\n今日のテーマは（${L.title}）です`;
   if(kind==='rtalk') return `復習として、5分程度の短い英会話ロールプレイをお願いします。
 ${ctx(L)}
 
@@ -336,7 +323,7 @@ function stepHTML(L,kind,s){
   let extra='';
   if(s.prompt) extra+=`<div class="btns"><button class="btn ${kind==='out'?'o':''}" data-act="copy" data-p="${s.prompt}" data-n="${L.n}">プロンプトをコピー</button>${GPT}</div>`;
   if(s.note) extra+=`<textarea data-note="${s.note}" data-n="${L.n}" placeholder="${esc(s.ph2)}">${esc(nt[s.note])}</textarea>`;
-  if(s.show){const t=myText(L.n);extra+=t?`<div class="quote">${esc(t)}</div>`:`<div class="note">②・③で英文を書くと、ここに表示されます</div>`;}
+  if(s.show){const t=myText(L.n);extra+=t?`<div class="quote">${esc(t)}</div>`:`<div class="note">③に添削後の英文を貼ると、ここに表示されます</div>`;}
   return `<div class="step ${on?'done':''}">
     <button class="chk" data-act="step" data-n="${L.n}" data-kind="${kind}" data-id="${s.id}" aria-label="完了">${CHECK}</button>
     <div class="sbody"><div class="stitle"><span class="num">STEP ${s.id}</span><span class="t">${s.t}</span>${s.tm?`<span class="time">${s.tm}</span>`:''}</div>
@@ -444,7 +431,7 @@ function renderRecords(){
   <h2>カレンダー</h2><div class="card">
     <div class="cal-head"><button data-act="mon" data-d="-1">‹</button><b>${y}年${m}月</b><button data-act="mon" data-d="1">›</button></div>
     <div class="cal">${cal}</div>
-    <div class="legend">少<i style="background:#f1f4f3"></i><i style="background:#cfeae5"></i><i style="background:#7ccabd"></i><i style="background:var(--pri)"></i>多（チェック数）</div></div>`;
+    <div class="legend">少<i style="background:#f5eee9"></i><i style="background:#ffe0cc"></i><i style="background:#ffa66b"></i><i style="background:#f2545b"></i>多（チェック数）</div></div>`;
   const memos=LESSONS.filter(L=>{const t=peek(L.n).notes;return t.inFb||t.outFb;}).reverse();
   h+=`<h2>自己フィードバックのメモ</h2><div class="card">`+(memos.length?memos.map(L=>{const t=peek(L.n).notes;
     return `<div class="memo"><div class="lesson-no">LESSON ${L.n} ${esc(L.title)}</div>
@@ -460,6 +447,11 @@ function renderSettings(){
     <div class="field"><span>学習日から何日後に復習するか<br><span class="muted">カンマ区切り（例：1,3,7,14）</span></span>
       <input id="intervals" inputmode="numeric" value="${S.settings.intervals.join(',')}"></div>
     <div class="btns"><button class="btn" data-act="saveInt">保存</button></div></div>
+  <h2>ChatGPTへのプロンプト（アウトプット STEP 1）</h2><div class="card">
+    <div class="desc">自由に書き換えられます（入力するとすぐ保存されます）。コピー時には末尾に「今日のテーマは（レッスン名）です」が自動で付きます。</div>
+    <textarea data-setting="promptOut" style="min-height:220px">${esc(S.settings.promptOut)}</textarea>
+    <div class="desc" style="margin-top:6px">末尾に付く例：今日のテーマは（${LBY[todayN()||1].title}）です</div>
+    <div class="btns"><button class="btn ghost" data-act="resetPrompt">初期の文章に戻す</button></div></div>
   <h2>毎日のリマインド</h2><div class="card">
     <div class="field"><span>通知する時刻</span><input id="rtime" type="time" value="${S.settings.time}"></div>
     <div class="desc" style="margin:8px 0">iPhoneのカレンダーに毎日くり返す予定（通知付き）を追加します。通知が来たら、このアプリを開いて「今日」タブの復習とレッスンを進めてください。</div>
@@ -542,6 +534,7 @@ document.addEventListener('click',e=>{
     case 'saveInt': { const v=$('#intervals').value.split(/[,、\s]+/).map(Number).filter(x=>Number.isInteger(x)&&x>0);
       const u=[...new Set(v)].sort((a,b)=>a-b); if(!u.length){toast('数字を入力してください');break;}
       S.settings.intervals=u; save(); render(); toast('復習のタイミングを保存しました'); break; }
+    case 'resetPrompt': if(confirm('プロンプトを初期の文章に戻しますか？')){S.settings.promptOut=DEFAULT_PROMPT;save();render();toast('初期の文章に戻しました');} break;
     case 'ics': S.settings.time=$('#rtime').value||'07:00'; save(); download('eigo-reminder.ics',makeICS(),'text/calendar'); break;
     case 'export': download(`eigo-backup-${TODAY.replace(/-/g,'')}.json`,JSON.stringify(S,null,1),'application/json'); break;
     case 'import': $('#importFile').click(); break;
@@ -550,7 +543,8 @@ document.addEventListener('click',e=>{
       for(const k in S.reviews) if(k.startsWith(d.n+'-')) delete S.reviews[k]; save(); closeModal(); render();} break;
   }
 });
-document.addEventListener('input',e=>{const t=e.target;if(t.dataset.note){rec(+t.dataset.n).notes[t.dataset.note]=t.value;save();}});
+document.addEventListener('input',e=>{const t=e.target;if(t.dataset.note){rec(+t.dataset.n).notes[t.dataset.note]=t.value;save();}
+  if(t.dataset.setting){S.settings[t.dataset.setting]=t.value;save();}});
 document.addEventListener('change',e=>{if(e.target.id==='rtime'){S.settings.time=e.target.value;save();}});
 $('#importFile').addEventListener('change',e=>{
   const f=e.target.files[0]; if(!f) return; const fr=new FileReader();
@@ -563,9 +557,13 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden){const t=y
 
 /* ホーム画面用アイコン */
 (function(){const c=document.createElement('canvas');c.width=c.height=180;const x=c.getContext('2d');
-  const g=x.createLinearGradient(0,0,180,180);g.addColorStop(0,'#14907f');g.addColorStop(1,'#0d6b5e');x.fillStyle=g;x.fillRect(0,0,180,180);
-  x.fillStyle='#fff';x.font='bold 72px -apple-system,Helvetica,sans-serif';x.textAlign='center';x.textBaseline='middle';x.fillText('EN',90,78);
-  x.strokeStyle='#fff';x.lineWidth=10;x.lineCap='round';x.lineJoin='round';x.beginPath();x.moveTo(62,128);x.lineTo(82,146);x.lineTo(120,112);x.stroke();
+  const g=x.createLinearGradient(0,0,180,180);g.addColorStop(0,'#ffb13b');g.addColorStop(.45,'#ff7a45');g.addColorStop(1,'#f2545b');x.fillStyle=g;x.fillRect(0,0,180,180);
+  const r=x.createRadialGradient(40,30,0,40,30,120);r.addColorStop(0,'rgba(255,255,255,.35)');r.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=r;x.fillRect(0,0,180,180);
+  x.fillStyle='#fff';x.shadowColor='rgba(120,30,20,.25)';x.shadowBlur=8;x.shadowOffsetY=3;
+  x.font='900 74px -apple-system,"Helvetica Neue",Helvetica,sans-serif';x.textAlign='center';x.textBaseline='middle';x.fillText('EN',90,76);
+  x.strokeStyle='#fff';x.lineWidth=11;x.lineCap='round';x.lineJoin='round';x.beginPath();x.moveTo(60,128);x.lineTo(80,147);x.lineTo(122,108);x.stroke();
+  x.shadowColor='transparent';x.fillStyle='#fff3b0';x.beginPath();const sx=156,sy=26;
+  for(let i=0;i<8;i++){const a=i*Math.PI/4,rr=i%2?5:14;x.lineTo(sx+rr*Math.sin(a),sy-rr*Math.cos(a));}x.closePath();x.fill();
   $('#touchIcon').href=c.toDataURL('image/png');})();
 
 render();
