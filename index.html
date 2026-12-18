@@ -316,7 +316,7 @@ ${myText(n)?`\n前回準備した英文：\n${myText(n)}\n`:''}
 /* ===== 描画 ===== */
 let tab='today', part=null, partFor=null, calMonth=TODAY.slice(0,7);
 const CHECK='<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
-const GPT='<a class="btn ghost" href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPTを開く ↗</a>';
+const GPT='<a class="btn ghost" href="chatgpt://">ChatGPTアプリを開く</a><a class="btn ghost" style="font-weight:500;font-size:12px" href="https://chatgpt.com/" target="_blank" rel="noopener">ブラウザ版 ↗</a>';
 
 function stepHTML(L,kind,s){
   const p=peek(L.n)[kind], on=!!p.steps[s.id], nt=peek(L.n).notes;
